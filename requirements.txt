@@ -1,0 +1,3 @@
+# Python API version must match the running CARLA 0.9.16 simulator.
+# The analysis script itself has no third-party dependencies.
+carla==0.9.16
